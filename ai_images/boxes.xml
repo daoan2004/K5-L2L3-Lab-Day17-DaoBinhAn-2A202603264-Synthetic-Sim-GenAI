@@ -1,0 +1,894 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <name>Day17-ai-images</name>
+    </task>
+  </meta>
+  <image id="0" name="g1_01.png" width="1672" height="941">
+    <box label="bus" occluded="1" z_order="0" xtl="1200.0" ytl="58.1" xbr="1672.0" ybr="810.9">
+      <attribute name="pid">ai-001</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1136.0" ytl="388.4" xbr="1222.0" ybr="676.7">
+      <attribute name="pid">ai-002</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="858.0" ytl="368.4" xbr="954.0" ybr="448.5">
+      <attribute name="pid">ai-003</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="696.0" ytl="360.4" xbr="740.0" ybr="448.5">
+      <attribute name="pid">ai-004</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="968.0" ytl="370.4" xbr="998.0" ybr="420.4">
+      <attribute name="pid">ai-005</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="830.0" ytl="372.4" xbr="860.0" ybr="416.4">
+      <attribute name="pid">ai-006</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1058.0" ytl="376.4" xbr="1096.0" ybr="432.5">
+      <attribute name="pid">ai-007</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="792.0" ytl="370.4" xbr="814.0" ybr="408.4">
+      <attribute name="pid">ai-008</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="610.0" ytl="380.4" xbr="640.0" ybr="416.4">
+      <attribute name="pid">ai-009</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="1" name="g1_02.png" width="1672" height="941">
+    <box label="bus" occluded="1" z_order="0" xtl="0.0" ytl="0.0" xbr="600.0" ybr="870.9">
+      <attribute name="pid">ai-001</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="518.0" ytl="420.4" xbr="578.0" ybr="564.6">
+      <attribute name="pid">ai-002</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="730.0" ytl="432.5" xbr="892.0" ybr="560.6">
+      <attribute name="pid">ai-003</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="2" name="g1_03.png" width="1672" height="941">
+    <box label="bus" occluded="1" z_order="0" xtl="1198.0" ytl="40.0" xbr="1672.0" ybr="648.7">
+      <attribute name="pid">ai-001</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1030.0" ytl="348.4" xbr="1154.0" ybr="596.6">
+      <attribute name="pid">ai-002</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1154.0" ytl="312.3" xbr="1214.0" ybr="554.6">
+      <attribute name="pid">ai-003</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="886.0" ytl="368.4" xbr="968.0" ybr="442.5">
+      <attribute name="pid">ai-004</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="3" name="g1_04.png" width="1672" height="941">
+    <box label="bus" occluded="1" z_order="0" xtl="0.0" ytl="92.1" xbr="620.0" ybr="760.8">
+      <attribute name="pid">ai-001</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="546.0" ytl="396.4" xbr="618.0" ybr="720.8">
+      <attribute name="pid">ai-002</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="740.0" ytl="406.4" xbr="920.0" ybr="558.6">
+      <attribute name="pid">ai-003</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="4" name="g1_05.png" width="1672" height="941">
+    <box label="bus" occluded="1" z_order="0" xtl="1116.0" ytl="52.1" xbr="1672.0" ybr="702.7">
+      <attribute name="pid">ai-001</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1116.0" ytl="406.4" xbr="1194.0" ybr="696.7">
+      <attribute name="pid">ai-002</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="742.0" ytl="426.5" xbr="920.0" ybr="574.6">
+      <attribute name="pid">ai-003</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="100.0" ytl="422.4" xbr="174.0" ybr="582.6">
+      <attribute name="pid">ai-004</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="988.0" ytl="434.5" xbr="1016.0" ybr="478.5">
+      <attribute name="pid">ai-005</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="1096.0" ytl="440.5" xbr="1122.0" ybr="484.5">
+      <attribute name="pid">ai-006</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="5" name="g2_01.png" width="1672" height="941">
+    <box label="bus" occluded="0" z_order="0" xtl="974.0" ytl="348.4" xbr="1160.0" ybr="542.6">
+      <attribute name="pid">ai-001</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="672.0" ytl="404.4" xbr="880.0" ybr="746.8">
+      <attribute name="pid">ai-002</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="174.0" ytl="446.5" xbr="562.0" ybr="658.7">
+      <attribute name="pid">ai-003</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="6" name="g2_02.png" width="1672" height="941">
+    <box label="bus" occluded="0" z_order="0" xtl="106.0" ytl="196.2" xbr="628.0" ybr="562.6">
+      <attribute name="pid">ai-001</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="840.0" ytl="390.4" xbr="1076.0" ybr="566.6">
+      <attribute name="pid">ai-002</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1130.0" ytl="342.4" xbr="1346.0" ybr="784.8">
+      <attribute name="pid">ai-003</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1310.0" ytl="342.4" xbr="1560.0" ybr="804.9">
+      <attribute name="pid">ai-004</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="658.0" ytl="402.4" xbr="690.0" ybr="484.5">
+      <attribute name="pid">ai-005</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="748.0" ytl="426.5" xbr="796.0" ybr="470.5">
+      <attribute name="pid">ai-006</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="7" name="g2_03.png" width="1672" height="941">
+    <box label="bus" occluded="1" z_order="0" xtl="992.0" ytl="226.2" xbr="1472.0" ybr="506.5">
+      <attribute name="pid">ai-001</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="460.0" ytl="342.4" xbr="770.0" ybr="586.6">
+      <attribute name="pid">ai-002</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="886.0" ytl="320.3" xbr="1106.0" ybr="696.7">
+      <attribute name="pid">ai-003</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="0.0" ytl="386.4" xbr="124.0" ybr="564.6">
+      <attribute name="pid">ai-004</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="288.0" ytl="386.4" xbr="354.0" ybr="476.5">
+      <attribute name="pid">ai-005</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="402.0" ytl="400.4" xbr="444.0" ybr="454.5">
+      <attribute name="pid">ai-006</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="804.0" ytl="402.4" xbr="840.0" ybr="456.5">
+      <attribute name="pid">ai-007</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="734.0" ytl="388.4" xbr="796.0" ybr="446.5">
+      <attribute name="pid">ai-008</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="206.0" ytl="400.4" xbr="242.0" ybr="470.5">
+      <attribute name="pid">ai-009</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="450.0" ytl="404.4" xbr="488.0" ybr="452.5">
+      <attribute name="pid">ai-010</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="8" name="g2_04.png" width="1672" height="941">
+    <box label="bus" occluded="1" z_order="0" xtl="1092.0" ytl="0.0" xbr="1672.0" ybr="734.8">
+      <attribute name="pid">ai-001</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1180.0" ytl="342.4" xbr="1370.0" ybr="748.8">
+      <attribute name="pid">ai-002</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="360.0" ytl="414.4" xbr="616.0" ybr="596.6">
+      <attribute name="pid">ai-003</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="9" name="g2_05.png" width="1672" height="941">
+    <box label="bus" occluded="0" z_order="0" xtl="0.0" ytl="96.1" xbr="554.0" ybr="542.6">
+      <attribute name="pid">ai-001</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="576.0" ytl="250.3" xbr="780.0" ybr="664.7">
+      <attribute name="pid">ai-002</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="692.0" ytl="300.3" xbr="866.0" ybr="644.7">
+      <attribute name="pid">ai-003</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1000.0" ytl="256.3" xbr="1234.0" ybr="658.7">
+      <attribute name="pid">ai-004</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="722.0" ytl="314.3" xbr="930.0" ybr="496.5">
+      <attribute name="pid">ai-005</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="928.0" ytl="320.3" xbr="1080.0" ybr="474.5">
+      <attribute name="pid">ai-006</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="558.0" ytl="346.4" xbr="582.0" ybr="414.4">
+      <attribute name="pid">ai-007</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1256.0" ytl="346.4" xbr="1278.0" ybr="414.4">
+      <attribute name="pid">ai-008</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1366.0" ytl="344.4" xbr="1390.0" ybr="416.4">
+      <attribute name="pid">ai-009</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="312.0" ytl="258.3" xbr="378.0" ybr="354.4">
+      <attribute name="pid">ai-010</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="10" name="g3_01.png" width="1672" height="941">
+    <box label="car" occluded="1" z_order="0" xtl="1020.0" ytl="298.3" xbr="1604.0" ybr="760.8">
+      <attribute name="pid">ai-001</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="332.0" ytl="332.4" xbr="478.0" ybr="714.8">
+      <attribute name="pid">ai-002</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="986.0" ytl="300.3" xbr="1096.0" ybr="614.7">
+      <attribute name="pid">ai-003</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="766.0" ytl="358.4" xbr="800.0" ybr="402.4">
+      <attribute name="pid">ai-004</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="11" name="g3_02.png" width="1672" height="941">
+    <box label="car" occluded="0" z_order="0" xtl="94.0" ytl="336.4" xbr="636.0" ybr="746.8">
+      <attribute name="pid">ai-001</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="998.0" ytl="406.4" xbr="1204.0" ybr="560.6">
+      <attribute name="pid">ai-002</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="760.0" ytl="394.4" xbr="854.0" ybr="638.7">
+      <attribute name="pid">ai-003</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="868.0" ytl="390.4" xbr="956.0" ybr="638.7">
+      <attribute name="pid">ai-004</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1368.0" ytl="378.4" xbr="1444.0" ybr="612.7">
+      <attribute name="pid">ai-005</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="12" name="g3_03.png" width="1672" height="941">
+    <box label="car" occluded="1" z_order="0" xtl="1070.0" ytl="106.1" xbr="1672.0" ybr="736.8">
+      <attribute name="pid">ai-001</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="608.0" ytl="320.3" xbr="726.0" ybr="436.5">
+      <attribute name="pid">ai-002</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="500.0" ytl="318.3" xbr="658.0" ybr="704.7">
+      <attribute name="pid">ai-003</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1024.0" ytl="292.3" xbr="1090.0" ybr="556.6">
+      <attribute name="pid">ai-004</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="13" name="g3_04.png" width="1672" height="941">
+    <box label="car" occluded="0" z_order="0" xtl="0.0" ytl="454.5" xbr="362.0" ybr="878.9">
+      <attribute name="pid">ai-001</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="304.0" ytl="358.4" xbr="782.0" ybr="650.7">
+      <attribute name="pid">ai-002</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="104.0" ytl="232.2" xbr="322.0" ybr="570.6">
+      <attribute name="pid">ai-003</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="832.0" ytl="358.4" xbr="902.0" ybr="552.6">
+      <attribute name="pid">ai-004</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1158.0" ytl="338.4" xbr="1246.0" ybr="548.6">
+      <attribute name="pid">ai-005</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1070.0" ytl="420.4" xbr="1100.0" ybr="460.5">
+      <attribute name="pid">ai-006</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="14" name="g3_05.png" width="1672" height="941">
+    <box label="car" occluded="0" z_order="0" xtl="1050.0" ytl="254.3" xbr="1672.0" ybr="730.8">
+      <attribute name="pid">ai-001</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="544.0" ytl="358.4" xbr="696.0" ybr="482.5">
+      <attribute name="pid">ai-002</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="334.0" ytl="328.3" xbr="436.0" ybr="576.6">
+      <attribute name="pid">ai-003</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="714.0" ytl="326.3" xbr="854.0" ybr="590.6">
+      <attribute name="pid">ai-004</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="15" name="g4_01.png" width="1672" height="941">
+    <box label="bus" occluded="0" z_order="0" xtl="718.0" ytl="232.2" xbr="1104.0" ybr="668.7">
+      <attribute name="pid">ai-001</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="350.0" ytl="490.5" xbr="610.0" ybr="680.7">
+      <attribute name="pid">ai-002</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1238.0" ytl="438.5" xbr="1342.0" ybr="690.7">
+      <attribute name="pid">ai-003</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="16" name="g4_02.png" width="1672" height="941">
+    <box label="bus" occluded="1" z_order="0" xtl="810.0" ytl="242.3" xbr="1082.0" ybr="512.5">
+      <attribute name="pid">ai-001</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="292.0" ytl="368.4" xbr="652.0" ybr="644.7">
+      <attribute name="pid">ai-002</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1052.0" ytl="366.4" xbr="1454.0" ybr="648.7">
+      <attribute name="pid">ai-003</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="694.0" ytl="342.4" xbr="834.0" ybr="592.6">
+      <attribute name="pid">ai-004</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1422.0" ytl="376.4" xbr="1524.0" ybr="488.5">
+      <attribute name="pid">ai-005</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="17" name="g4_03.png" width="1672" height="941">
+    <box label="bus" occluded="1" z_order="0" xtl="1082.0" ytl="238.3" xbr="1672.0" ybr="782.8">
+      <attribute name="pid">ai-001</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="778.0" ytl="504.5" xbr="954.0" ybr="658.7">
+      <attribute name="pid">ai-002</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1114.0" ytl="478.5" xbr="1192.0" ybr="752.8">
+      <attribute name="pid">ai-003</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="688.0" ytl="520.6" xbr="720.0" ybr="574.6">
+      <attribute name="pid">ai-004</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="18" name="g4_04.png" width="1672" height="941">
+    <box label="bus" occluded="0" z_order="0" xtl="312.0" ytl="284.3" xbr="678.0" ybr="596.6">
+      <attribute name="pid">ai-001</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="836.0" ytl="300.3" xbr="1244.0" ybr="682.7">
+      <attribute name="pid">ai-002</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1232.0" ytl="410.4" xbr="1280.0" ybr="626.7">
+      <attribute name="pid">ai-003</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1364.0" ytl="394.4" xbr="1442.0" ybr="686.7">
+      <attribute name="pid">ai-004</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="19" name="g4_05.png" width="1672" height="941">
+    <box label="bus" occluded="1" z_order="0" xtl="996.0" ytl="190.2" xbr="1622.0" ybr="722.8">
+      <attribute name="pid">ai-001</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="642.0" ytl="480.5" xbr="788.0" ybr="590.6">
+      <attribute name="pid">ai-002</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1042.0" ytl="412.4" xbr="1244.0" ybr="836.9">
+      <attribute name="pid">ai-003</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="582.0" ytl="490.5" xbr="606.0" ybr="528.6">
+      <attribute name="pid">ai-004</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="610.0" ytl="488.5" xbr="632.0" ybr="518.6">
+      <attribute name="pid">ai-005</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="404.0" ytl="472.5" xbr="430.0" ybr="548.6">
+      <attribute name="pid">ai-006</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="20" name="g5_01.png" width="1672" height="941">
+    <box label="bus" occluded="1" z_order="0" xtl="0.0" ytl="80.1" xbr="588.0" ybr="636.7">
+      <attribute name="pid">ai-001</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="614.0" ytl="390.4" xbr="830.0" ybr="602.6">
+      <attribute name="pid">ai-002</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="986.0" ytl="444.5" xbr="1222.0" ybr="622.7">
+      <attribute name="pid">ai-003</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1330.0" ytl="404.4" xbr="1672.0" ybr="748.8">
+      <attribute name="pid">ai-004</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="170.0" ytl="312.3" xbr="468.0" ybr="818.9">
+      <attribute name="pid">ai-005</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="456.0" ytl="354.4" xbr="700.0" ybr="836.9">
+      <attribute name="pid">ai-006</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="456.0" ytl="402.4" xbr="552.0" ybr="598.6">
+      <attribute name="pid">ai-007</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="766.0" ytl="414.4" xbr="902.0" ybr="688.7">
+      <attribute name="pid">ai-008</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="892.0" ytl="404.4" xbr="1006.0" ybr="656.7">
+      <attribute name="pid">ai-009</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1224.0" ytl="430.5" xbr="1336.0" ybr="646.7">
+      <attribute name="pid">ai-010</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="21" name="g5_02.png" width="1672" height="941">
+    <box label="bus" occluded="1" z_order="0" xtl="1200.0" ytl="98.1" xbr="1672.0" ybr="618.7">
+      <attribute name="pid">ai-001</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="664.0" ytl="392.4" xbr="914.0" ybr="610.6">
+      <attribute name="pid">ai-002</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="956.0" ytl="394.4" xbr="1150.0" ybr="558.6">
+      <attribute name="pid">ai-003</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="800.0" ytl="310.3" xbr="996.0" ybr="490.5">
+      <attribute name="pid">ai-004</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="62.0" ytl="380.4" xbr="174.0" ybr="702.7">
+      <attribute name="pid">ai-005</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="196.0" ytl="400.4" xbr="272.0" ybr="618.7">
+      <attribute name="pid">ai-006</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="274.0" ytl="360.4" xbr="370.0" ybr="600.6">
+      <attribute name="pid">ai-007</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="364.0" ytl="356.4" xbr="546.0" ybr="696.7">
+      <attribute name="pid">ai-008</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="536.0" ytl="398.4" xbr="646.0" ybr="586.6">
+      <attribute name="pid">ai-009</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1102.0" ytl="366.4" xbr="1244.0" ybr="600.6">
+      <attribute name="pid">ai-010</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1264.0" ytl="384.4" xbr="1428.0" ybr="668.7">
+      <attribute name="pid">ai-011</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="470.0" ytl="366.4" xbr="500.0" ybr="418.4">
+      <attribute name="pid">ai-012</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="516.0" ytl="374.4" xbr="544.0" ybr="432.5">
+      <attribute name="pid">ai-013</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="600.0" ytl="366.4" xbr="632.0" ybr="430.5">
+      <attribute name="pid">ai-014</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="622.0" ytl="362.4" xbr="672.0" ybr="464.5">
+      <attribute name="pid">ai-015</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="660.0" ytl="368.4" xbr="702.0" ybr="430.5">
+      <attribute name="pid">ai-016</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="698.0" ytl="356.4" xbr="736.0" ybr="412.4">
+      <attribute name="pid">ai-017</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="738.0" ytl="366.4" xbr="772.0" ybr="420.4">
+      <attribute name="pid">ai-018</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="22" name="g5_03.png" width="1672" height="941">
+    <box label="bus" occluded="1" z_order="0" xtl="302.0" ytl="164.2" xbr="742.0" ybr="544.6">
+      <attribute name="pid">ai-001</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="1070.0" ytl="386.4" xbr="1390.0" ybr="598.6">
+      <attribute name="pid">ai-002</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1266.0" ytl="380.4" xbr="1672.0" ybr="903.0">
+      <attribute name="pid">ai-003</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="546.0" ytl="370.4" xbr="864.0" ybr="824.9">
+      <attribute name="pid">ai-004</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="924.0" ytl="358.4" xbr="1154.0" ybr="810.9">
+      <attribute name="pid">ai-005</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="798.0" ytl="382.4" xbr="932.0" ybr="628.7">
+      <attribute name="pid">ai-006</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="896.0" ytl="380.4" xbr="996.0" ybr="570.6">
+      <attribute name="pid">ai-007</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="486.0" ytl="384.4" xbr="626.0" ybr="654.7">
+      <attribute name="pid">ai-008</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="606.0" ytl="366.4" xbr="694.0" ybr="490.5">
+      <attribute name="pid">ai-009</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="62.0" ytl="390.4" xbr="210.0" ybr="614.7">
+      <attribute name="pid">ai-010</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="172.0" ytl="366.4" xbr="300.0" ybr="598.6">
+      <attribute name="pid">ai-011</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="250.0" ytl="390.4" xbr="308.0" ybr="462.5">
+      <attribute name="pid">ai-012</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="298.0" ytl="394.4" xbr="320.0" ybr="426.5">
+      <attribute name="pid">ai-013</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="23" name="g5_04.png" width="1672" height="941">
+    <box label="bus" occluded="0" z_order="0" xtl="0.0" ytl="0.0" xbr="350.0" ybr="790.8">
+      <attribute name="pid">ai-001</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="760.0" ytl="298.3" xbr="1010.0" ybr="570.6">
+      <attribute name="pid">ai-002</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="516.0" ytl="412.4" xbr="750.0" ybr="598.6">
+      <attribute name="pid">ai-003</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="796.0" ytl="388.4" xbr="906.0" ybr="554.6">
+      <attribute name="pid">ai-004</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="984.0" ytl="390.4" xbr="1108.0" ybr="630.7">
+      <attribute name="pid">ai-005</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1158.0" ytl="402.4" xbr="1282.0" ybr="620.7">
+      <attribute name="pid">ai-006</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1314.0" ytl="384.4" xbr="1470.0" ybr="670.7">
+      <attribute name="pid">ai-007</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="396.0" ytl="348.4" xbr="558.0" ybr="690.7">
+      <attribute name="pid">ai-008</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1542.0" ytl="382.4" xbr="1604.0" ybr="576.6">
+      <attribute name="pid">ai-009</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1616.0" ytl="390.4" xbr="1658.0" ybr="460.5">
+      <attribute name="pid">ai-010</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1440.0" ytl="382.4" xbr="1468.0" ybr="476.5">
+      <attribute name="pid">ai-011</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="26.0" ytl="326.3" xbr="108.0" ybr="426.5">
+      <attribute name="pid">ai-012</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="98.0" ytl="320.3" xbr="182.0" ybr="430.5">
+      <attribute name="pid">ai-013</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="24" name="g5_05.png" width="1672" height="941">
+    <box label="bus" occluded="1" z_order="0" xtl="1096.0" ytl="310.3" xbr="1430.0" ybr="558.6">
+      <attribute name="pid">ai-001</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="686.0" ytl="442.5" xbr="968.0" ybr="664.7">
+      <attribute name="pid">ai-002</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="974.0" ytl="450.5" xbr="1226.0" ybr="630.7">
+      <attribute name="pid">ai-003</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="174.0" ytl="426.5" xbr="530.0" ybr="592.6">
+      <attribute name="pid">ai-004</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="0.0" ytl="400.4" xbr="258.0" ybr="794.8">
+      <attribute name="pid">ai-005</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="354.0" ytl="450.5" xbr="498.0" ybr="706.8">
+      <attribute name="pid">ai-006</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1214.0" ytl="448.5" xbr="1408.0" ybr="710.8">
+      <attribute name="pid">ai-007</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1484.0" ytl="452.5" xbr="1672.0" ybr="758.8">
+      <attribute name="pid">ai-008</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="522.0" ytl="414.4" xbr="588.0" ybr="538.6">
+      <attribute name="pid">ai-009</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="602.0" ytl="416.4" xbr="654.0" ybr="532.6">
+      <attribute name="pid">ai-010</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="652.0" ytl="414.4" xbr="704.0" ybr="532.6">
+      <attribute name="pid">ai-011</attribute>
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+</annotations>
